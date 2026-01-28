@@ -2,6 +2,9 @@ import { MemberProvider } from '@/integrations';
 import { createBrowserRouter, RouterProvider, Navigate, Outlet } from 'react-router-dom';
 import { ScrollToTop } from '@/lib/scroll-to-top';
 import ErrorPage from '@/integrations/errorHandlers/ErrorPage';
+import HomePage from '@/components/pages/HomePage';
+import UploadPage from '@/components/pages/UploadPage';
+import BuilderPage from '@/components/pages/BuilderPage';
 
 // Layout component that includes ScrollToTop
 function Layout() {
@@ -21,7 +24,15 @@ const router = createBrowserRouter([
     children: [
       {
         index: true,
-        element: <div>Wix Vibe</div>,
+        element: <HomePage />,
+      },
+      {
+        path: "upload",
+        element: <UploadPage />,
+      },
+      {
+        path: "builder",
+        element: <BuilderPage />,
       },
       {
         path: "*",
