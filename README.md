@@ -1,137 +1,83 @@
-# Wixstro - Wix Astro Template
+# Resume Forge 🚀
 
-A modern, full-featured Wix Astro template built with React, TypeScript, and Tailwind CSS. This template provides a solid foundation for building dynamic, interactive websites with Wix's powerful ecosystem.
+![Astro](https://img.shields.io/badge/Astro-5.0-orange?style=flat&logo=astro)
+![React](https://img.shields.io/badge/React-18-blue?style=flat&logo=react)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-cyan?style=flat&logo=tailwindcss)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat)
 
-## 🚀 Features
+> **Resume Forge** is a futuristic, standalone resume builder application designed with a neon-glassmorphism aesthetic. Built for speed and visual impact, it allows users to craft professional resumes with real-time preview and PDF export capabilities.
 
-- **Astro Framework** - Modern static site generator with server-side rendering
-- **React Integration** - Full React support with JSX components
-- **TypeScript** - Type-safe development experience
-- **Tailwind CSS** - Utility-first CSS framework with custom components
-- **Wix Integration** - Seamless integration with Wix services and APIs
-- **Modern UI Components** - Radix UI components with custom styling
-- **Authentication** - Built-in member authentication and protected routes
-- **CMS Integration** - Content management system integration
-- **Client-side Routing** - React Router for seamless navigation
-- **Responsive Design** - Mobile-first responsive design
-- **Testing** - Vitest testing framework setup
-- **Development Tools** - ESLint, TypeScript checking, and more
+## ✨ Features
+
+- **Futuristic UI**: Immersive Glassmorphism design with neon accents and smooth animations.
+- **Real-time Preview**: See your resume update instantly as you type.
+- **Interactive Forms**:
+  - **Personal Info**: Profile details and contact info.
+  - **Experience**: Add multiple job roles with descriptions.
+  - **Education**: Track your academic journey.
+  - **Skills**: Visual sliders for skill proficiency.
+- **PDF Export**: High-quality download powered by `html2pdf.js`.
+- **Local Persistence**: Your data is saved locally so you don't lose progress on refresh.
+- **Responsive**: Fully optimized for diverse screen sizes.
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Astro 5.8.0
-- **Frontend**: React 18.3.0
-- **Styling**: Tailwind CSS 3.4.14
-- **Language**: TypeScript 5.8.3
-- **UI Components**: Radix UI
-- **State Management**: Zustand
-- **Forms**: React Hook Form with Zod validation
-- **Testing**: Vitest
-- **Build Tool**: Vite
-- **Deployment**: Cloudflare
-
+- **Framework**: [Astro](https://astro.build/)
+- **UI Library**: [React](https://react.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/) + `tailwindcss-animate`
+- **State Management**: [Zustand](https://zustand-demo.pmnd.rs/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **PDF Generation**: [html2pdf.js](https://ekoopmans.github.io/html2pdf.js/)
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-- Node.js (version 18 or higher)
-- npm or yarn package manager
-- Wix account and site
+- Node.js (v18 or higher)
+- npm
 
 ### Installation
 
-1. **Install dependencies**:
-   ```bash
-   npm run install-template
-   ```
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/Aaryghadage/Resume-Builder.git
+    cd Resume-Builder
+    ```
 
-2. **Set up environment variables**:
-   ```bash
-   npm run env
-   ```
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-3. **Start development server**:
-   ```bash
-   npm run dev
-   ```
+3.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
 
-The development server will start and you can view your site at `http://localhost:4321`.
+4.  **Open your browser:**
+    Navigate to `http://localhost:4321` (or the port shown in your terminal).
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```
-main/
-├── src/
-│   ├── components/          # React components
-│   │   ├── ui/             # Reusable UI components
-│   │   ├── Head.tsx        # Page head component
-│   │   └── Router.tsx      # Routing component
-│   ├── hooks/              # Custom React hooks
-│   ├── lib/                # Utility functions
-│   ├── pages/              # Astro pages
-│   └── styles/             # Global styles
-├── integrations/           # Wix integrations
-│   ├── cms/               # CMS integration
-│   └── members/           # Member authentication
-├── public/                # Static assets
-└── eslint-rules/          # Custom ESLint rules
-```
-
-## 🎨 UI Components
-
-This template includes a comprehensive set of UI components built with Radix UI and styled with Tailwind CSS:
-
-- **Layout**: Accordion, Collapsible, Tabs, Sheet
-- **Forms**: Input, Select, Checkbox, Radio Group, Switch
-- **Navigation**: Navigation Menu, Menubar, Breadcrumb
-- **Feedback**: Alert, Toast, Progress, Skeleton
-- **Overlays**: Dialog, Popover, Tooltip, Hover Card
-- **Data Display**: Table, Card, Badge, Avatar
-- **Interactive**: Button, Toggle, Slider, Command
-
-## 🔧 Available Scripts
-
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run release` - Release to Wix
-- `npm run env` - Pull environment variables
-- `npm run check` - Type check with Astro
-- `npm run test:run` - Run tests
-- `npm run install-template` - Install dependencies
-
-## 🧪 Testing
-
-The project includes Vitest for testing:
-
-```bash
-npm run test:run
-```
-
-## 📱 Responsive Design
-
-The template is built with a mobile-first approach and includes:
-
-- Responsive breakpoints
-- Touch-friendly interactions
-- Optimized images
-- Flexible layouts
-
-## 🚀 Deployment
-
-The template is configured for deployment on Cloudflare:
-
-```bash
-npm run build
+src/
+├── components/
+│   ├── ResumeBuilder/      # Core builder logic & forms
+│   │   ├── forms/          # Input forms (Education, Experience, etc.)
+│   │   ├── BuilderApp.tsx  # Main application container
+│   │   ├── EditorPanel.tsx # Left panel for editing
+│   │   ├── PreviewPanel.tsx# Right panel for live preview
+│   │   └── ResumeTemplate.tsx # The actual resume design
+│   └── ui/                 # Reusable UI components (buttons, inputs, sliders)
+├── pages/                  # Astro pages (entry point)
+├── store/                  # Zustand state store
+└── styles/                 # Global CSS & Tailwind layers
 ```
 
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Run tests and linting
-5. Submit a pull request
+Contributions are welcome! Please feel free to submit a Pull Request.
 
+## 📄 License
 
+This project is open-source and available under the [MIT License](LICENSE).

@@ -1,0 +1,10 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { BuilderApp } from "@/components/ResumeBuilder/BuilderApp";
+---
+
+<Layout title="Builder | Resume Forge">
+  <div class="min-h-screen bg-black text-white">
+    <BuilderApp client:only="react" />
+  </div>
+</Layout>
